@@ -165,7 +165,7 @@
 ## 🏆 Achievements & Research
 
 - 📄 Research paper published in [IRJMETS](https://share.google/MHJWXTYVhShywNV8C).
-- 🔗 [Published Research Paper – DOI: 10.5281/zenodo.24781424](https://doi.org/10.5281/zenodo.24781424).
+- 🔗 Research paper published in Zendo [Published Research Paper – DOI: 10.5281/zenodo.24781424](https://doi.org/10.5281/zenodo.24781424).
 - 🔬 Research papers submitted to Springer and IEEE.
 - ©️ Received copyright for a Mental Health Awareness Platform.
 - 🏅 Participated in national-level hackathons.
@@ -179,19 +179,6 @@
 Currently exploring foreign languages and improving my language skills.
 
 🗣️ [View my Duolingo Profile](https://www.duolingo.com/profile/AjayWagh27?via=share_profile_link)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ajaywagh27&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaywagh27&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ajaywagh27&theme=tokyonight&hide_border=true"/>
-</p>
 
 ---
 
